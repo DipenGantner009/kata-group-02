@@ -1,6 +1,6 @@
-namespace TaskList.Tests;
+﻿namespace TaskList.Tests.Domain;
 
-public class Tests
+public class ProjectTests
 {
     [SetUp]
     public void Setup()

@@ -12,9 +12,9 @@ public class Task
     
     public DateTime CreatedAt { get; private set; }
     
-    public Deadline Deadline { get; private set; }
+    public Deadline? Deadline { get; private set; }
 
-    public void Create(string taskId, string taskTitle, int projectId, Deadline deadLine)
+    public void Create(string taskId, string taskTitle, int projectId, Deadline? deadLine)
     {
         this.Id = taskId;
         this.Title = taskTitle;

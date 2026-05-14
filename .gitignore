@@ -1,0 +1,67 @@
+/*.user
+
+# User-specific files
+**/.idea/*
+
+# Build results
+newman/
+[Dd]ebug/
+[Rr]elease/
+*_i.c
+*_p.c
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli 
+*.tlh
+*.tmp
+*.vspscc
+.builds
+*.dotCover
+*.nupkg
+*.dll
+*.pdb
+*.jar
+*.data
+bin/
+obj/
+project.lock.json
+**/*.orig
+**/lcov.info
+**/coverage.json
+**/*.log
+log*.txt
+appsettings.local.json
+packages/*
+
+# Generated files
+**/TestCoverage/*
+**/TestReports/*
+testsResults
+**/testresults*.xml
+src/Enviso.EventCenter.Api/XmlComments.xml
+swagger.json
+artifacts/
+
+# Nuke
+.nuke/temp
+
+# Docker
+.docker/
+
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+**/ca.ruleset
+**/.editorconfig
